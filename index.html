@@ -1,84 +1,30 @@
-<!DOCTYPE html>
-<html lang="mr">
-<head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>दत्तगुरू गॅस सर्विस | कन्नड</title>
-  <meta name="description" content="दत्तगुरू गॅस सर्विस, कन्नड येथे गॅस शेगडी सर्व्हिसिंग व रिपेअरिंग, नवीन शेगडी, मिक्सर-कुकर विक्री व रिपेअरिंग सेवा.">
-  <style>
-    :root { --orange:#f28c18; --red:#a9231b; --dark:#202124; --cream:#fff8ed; --muted:#5f6368; }
-    * { box-sizing:border-box; }
-    body { margin:0; font-family:Arial,"Noto Sans Devanagari",sans-serif; color:var(--dark); background:#fff; line-height:1.6; }
-    header { background:linear-gradient(120deg,var(--red),#d85b16); color:white; padding:18px 7%; display:flex; align-items:center; justify-content:space-between; gap:16px; flex-wrap:wrap; }
-    .brand { font-size:1.35rem; font-weight:800; }
-    nav a { color:white; text-decoration:none; margin-left:18px; font-weight:600; }
-    .hero { padding:65px 7%; background:var(--cream); display:grid; grid-template-columns:1.4fr 1fr; gap:35px; align-items:center; }
-    .hero h1 { font-size:clamp(2rem,5vw,3.3rem); line-height:1.2; margin:0 0 16px; }
-    .hero h1 span { color:var(--red); }
-    .hero p { font-size:1.1rem; color:var(--muted); }
-    .hero-art { background:linear-gradient(145deg,#ffe0a8,#fff4db); border:2px dashed #e8a44e; border-radius:24px; padding:35px 20px; text-align:center; font-size:1.4rem; font-weight:800; color:var(--red); }
-    .btn { display:inline-block; padding:12px 22px; background:var(--red); color:white; border-radius:9px; text-decoration:none; font-weight:700; margin:8px 8px 0 0; }
-    .btn.alt { background:var(--orange); }
-    section { padding:55px 7%; }
-    h2 { text-align:center; font-size:2rem; margin:0 0 28px; }
-    .services { display:grid; grid-template-columns:repeat(3,1fr); gap:18px; }
-    .service { background:#fff; border:1px solid #eee; border-radius:15px; padding:23px; box-shadow:0 5px 18px #00000008; }
-    .service .emoji { font-size:2rem; }
-    .service h3 { margin:10px 0 6px; color:var(--red); }
-    .about { background:#f7f7f7; text-align:center; }
-    .about p { max-width:750px; margin:0 auto; font-size:1.08rem; }
-    .contact { background:var(--cream); text-align:center; }
-    .contact p { margin:8px; }
-    footer { background:#202124; color:#ddd; text-align:center; padding:22px 7%; }
-    @media(max-width:700px) { .hero { grid-template-columns:1fr; padding:45px 6%; } .services { grid-template-columns:1fr; } nav a { margin:0 10px 0 0; } section { padding:42px 6%; } }
-  </style>
-</head>
-<body>
-  <header>
-    <div class="brand">🔧 दत्तगुरू गॅस सर्विस</div>
-    <nav><a href="#services">आमच्या सेवा</a><a href="#about">आमच्याबद्दल</a><a href="#contact">संपर्क</a></nav>
-  </header>
-
-  <main>
-    <div class="hero">
-      <div>
-        <h1>आपल्या घरगुती उपकरणांची <span>विश्वासार्ह सेवा!</span></h1>
-        <p>गॅस शेगडी सर्व्हिसिंग व रिपेअरिंग, नवीन शेगडी, मिक्सर आणि कुकर विक्री व रिपेअरिंग — सर्व एकाच ठिकाणी.</p>
-        <a class="btn" href="#contact">संपर्क करा</a>
-        <a class="btn alt" href="#services">सेवा पाहा</a>
-      </div>
-      <div class="hero-art">दत्तगुरू गॅस सर्विस<br><small>कन्नड</small><br>गुणवत्ता • विश्वास • सेवा</div>
-    </div>
-
-    <section id="services">
-      <h2>आमच्या सेवा</h2>
-      <div class="services">
-        <article class="service"><div class="emoji">🔥</div><h3>गॅस शेगडी सर्व्हिसिंग</h3><p>गॅस शेगडीची तपासणी, स्वच्छता व सर्व्हिसिंग.</p></article>
-        <article class="service"><div class="emoji">☀️</div><h3>सूर्या इन्फ्रारेड शेगडी</h3><p>सध्या सूर्या कंपनीची इन्फ्रारेड शेगडी उपलब्ध.</p></article>
-        <article class="service"><div class="emoji">🛠️</div><h3>गॅस शेगडी रिपेअरिंग</h3><p>गॅस शेगडीतील बिघाड दुरुस्ती व देखभाल.</p></article>
-        <article class="service"><div class="emoji">🛒</div><h3>नवीन गॅस शेगडी</h3><p>नवीन गॅस शेगडी खरेदीसाठी दुकानात भेट द्या.</p></article>
-        <article class="service"><div class="emoji">🥤</div><h3>मिक्सर विक्री व रिपेअरिंग</h3><p>मिक्सरच्या दुरुस्तीची सेवा तसेच नवीन मिक्सर उपलब्ध.</p></article>
-        <article class="service"><div class="emoji">🍲</div><h3>कुकर विक्री व रिपेअरिंग</h3><p>कुकर दुरुस्ती आणि नवीन कुकरसाठी सेवा.</p></article>
-        <article class="service"><div class="emoji">🤝</div><h3>ग्राहक सेवा</h3><p>आपल्या गरजेनुसार योग्य मार्गदर्शन आणि विश्वासार्ह सेवा.</p></article>
-      </div>
-    </section>
-
-    <section class="about" id="about">
-      <h2>आमच्याबद्दल</h2>
-      <p>दत्तगुरू गॅस सर्विस, कन्नड येथे घरगुती उपकरणांच्या विक्री आणि दुरुस्तीची सेवा दिली जाते. उत्तम काम, विश्वासार्ह सेवा आणि ग्राहकांचे समाधान हे आमचे ध्येय आहे.</p>
-      <p><strong>मालक: गोकुळ जाधव</strong></p>
-    </section>
-
-    <section class="contact" id="contact">
-      <h2>संपर्क व दुकानाचा पत्ता</h2>
-      <p><strong>दत्तगुरू गॅस सर्विस</strong></p>
-      <p>कन्नड, महाराष्ट्र</p>
-      <p>मोबाईल: <strong>9096231144</strong></p>
-      <p>दुकानाचा पूर्ण पत्ता व वेळ लवकरच अपडेट करा.</p>
-      <a class="btn" href="tel:9096231144">📞 फोन करा</a>
-      <a class="btn alt" href="https://wa.me/919096231144">WhatsApp वर संपर्क करा</a>
-    </section>
-  </main>
-  <footer>© दत्तगुरू गॅस सर्विस, कन्नड | सर्व हक्क राखीव</footer>
-</body>
-</html>
+<!doctype html>
+<html lang="mr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>श्री दत्तगुरू गॅस सर्विस | कन्नड</title>
+<style>
+body{margin:0;font-family:Arial,sans-serif;color:#242424;line-height:1.6}header{background:#a9231b;color:white;padding:18px 6%;font-size:23px;font-weight:bold}
+.hero{padding:42px 6%;background:#fff7e9;text-align:center}.hero h1{color:#a9231b}section{padding:35px 6%}h2{text-align:center;color:#a9231b}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:15px}.card{border:1px solid #eee;border-radius:14px;padding:20px;box-shadow:0 4px 15px #0001;cursor:pointer}.card:hover{background:#fff7e9}.card h3{color:#a9231b}.detail{display:none;background:#fff7e9;padding:20px;border-radius:12px;margin-top:20px}.detail.show{display:block}.photo{display:inline-block;padding:22px;border:1px dashed #bd914e;background:white;border-radius:10px;margin:8px}.btn{display:inline-block;background:#a9231b;color:white;padding:10px 16px;border-radius:8px;text-decoration:none;margin:5px}.repair{background:#f6f6f6}footer{background:#222;color:white;text-align:center;padding:20px}
+</style></head><body>
+<header>🔧 श्री दत्तगुरू गॅस सर्विस | कन्नड</header>
+<div class="hero"><h1>आपल्या घरगुती उपकरणांची विश्वासार्ह सेवा!</h1><p>नवीन Products आणि Repairing सेवा — सर्व एकाच ठिकाणी.</p><a class="btn" href="#products">Products पाहा</a><a class="btn" href="#repair">Repairing सेवा</a></div>
+<section id="products"><h2>🛍️ नवीन Products</h2><p style="text-align:center">प्रॉडक्टवर टॅप करून माहिती पाहा</p><div class="grid">
+<div class="card" onclick="info('Surya Gas शेगडी','Surya कंपनीच्या नवीन गॅस शेगड्या. मॉडेल व किंमतीसाठी संपर्क करा.')"><h3>🔥 Surya Gas शेगडी</h3><p>नवीन Gas Cooktops</p></div>
+<div class="card" onclick="info('Surya Infrared','Surya Infrared Cooktop उपलब्धतेसाठी दुकानात चौकशी करा.')"><h3>♨️ Surya Infrared</h3><p>Infrared Cooktop</p></div>
+<div class="card" onclick="info('Jyoti Mixer','नवीन Jyoti Mixer Grinder उपलब्धतेसाठी संपर्क करा.')"><h3>🥤 Jyoti Mixer</h3><p>नवीन Mixer Grinder</p></div>
+<div class="card" onclick="info('Sumeet Mixer','नवीन Sumeet Mixer Grinder उपलब्धतेसाठी संपर्क करा.')"><h3>🥤 Sumeet Mixer</h3><p>नवीन Mixer Grinder</p></div>
+<div class="card" onclick="info('New Cookers','नवीन कुकर विक्रीसाठी दुकानात संपर्क करा.')"><h3>🍲 New Cookers</h3><p>नवीन कुकर</p></div>
+<div class="card" onclick="info('Bajaj Ceiling Fans','नवीन Bajaj Ceiling Fans उपलब्धतेसाठी संपर्क करा.')"><h3>🌀 Bajaj Ceiling Fans</h3><p>नवीन पंखे</p></div>
+</div><div class="detail" id="detail"><h3 id="title"></h3><p id="desc"></p><div class="photo">📷 संबंधित Product Photos येथे जोडले जातील</div><br><a class="btn" href="tel:9096231144">📞 फोन करा</a><a class="btn" href="https://wa.me/919096231144">WhatsApp</a></div></section>
+<section id="repair" class="repair"><h2>🛠️ Repairing / दुरुस्ती सेवा</h2><p style="text-align:center">सेवेवर टॅप करून माहिती पाहा</p><div class="grid">
+<div class="card" onclick="info('Gas शेगडी Repairing','गॅस शेगडी दुरुस्ती व सर्व्हिसिंग सेवा.')"><h3>🔥 Gas शेगडी Repairing</h3></div>
+<div class="card" onclick="info('Mixer Repairing','मिक्सर तपासणी व दुरुस्ती सेवा.')"><h3>🥤 Mixer Repairing</h3></div>
+<div class="card" onclick="info('Cooker Repairing','कुकर तपासणी व दुरुस्ती सेवा.')"><h3>🍲 Cooker Repairing</h3></div>
+<div class="card" onclick="info('Press Repairing','इलेक्ट्रिक प्रेस तपासणी व दुरुस्ती सेवा.')"><h3>👔 Press Repairing</h3></div>
+<div class="card" onclick="info('Fan Repairing','पंख्याची तपासणी व दुरुस्ती सेवा.')"><h3>🌀 Fan Repairing</h3></div>
+</div></section>
+<section><h2>आमच्याबद्दल</h2><p style="text-align:center">दत्तगुरू गॅस सर्विस, कन्नड येथे नवीन घरगुती उपकरणे आणि दुरुस्ती सेवा उपलब्ध.<br><b>मालक: गोकुळ जाधव</b></p></section>
+<section style="background:#fff7e9;text-align:center"><h2>संपर्क करा</h2><p>मोबाईल: <b>9096231144</b></p><a class="btn" href="tel:9096231144">फोन करा</a><a class="btn" href="https://wa.me/919096231144">WhatsApp</a></section>
+<footer>© श्री दत्तगुरू गॅस सर्विस, कन्नड</footer>
+<script>function info(t,d){document.getElementById('detail').classList.add('show');document.getElementById('title').textContent=t;document.getElementById('desc').textContent=d;document.getElementById('detail').scrollIntoView({behavior:'smooth'});}</script>
+</body></html>
